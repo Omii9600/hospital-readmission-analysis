@@ -1,0 +1,14 @@
+# ─────────────────────────────────────────────────────────
+# Hospital Readmission Analysis — Python Requirements
+#
+# NOTE: Python is used ONLY for data preparation.
+# The actual analysis lives in the Excel workbook.
+#
+# Install: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────
+
+# Data loading and CSV handling
+pandas>=1.5.0
+
+# Excel file writing (Raw_Data sheet population)
+openpyxl>=3.1.0
