@@ -325,13 +325,13 @@ hospital-readmission-analysis/
 
 ## 👤 About the Analyst
 
-**Om**
+**Om Abhale**
 
-🎓 M.Sc. with Distinction — Royal Holloway, University of London  
+🎓 M.Sc. Data Science and Analytics with Distinction — Royal Holloway, University of London  
 💼 Internship — Paymint (FinTech · Payments Domain)  
 🎯 Seeking Data Analyst & Business Analyst roles  
-🔗 [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN_URL)  
-💻 [GitHub](https://github.com/YOUR_USERNAME)
+🔗 [LinkedIn](https://www.linkedin.com/in/om-abhale-2519441a1/)  
+💻 [GitHub](https://github.com/Omii9600)
 
 **This project demonstrates:**
 - Descriptive data analysis on a real-world healthcare dataset
