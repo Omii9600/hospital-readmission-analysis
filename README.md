@@ -322,25 +322,6 @@ hospital-readmission-analysis/
 > **Note on Python:** Python was used solely as a **data loading utility** — to read the 66,587-row CSV and write it into the Excel workbook's `Raw_Data` sheet. All analysis, formulas, named ranges, conditional formatting, charts, and tables were built in **Microsoft Excel**. The `scripts/data_loader.py` file is a helper, not the project.
 
 ---
-
-## 👤 About the Analyst
-
-**Om Abhale**
-
-🎓 M.Sc. Data Science and Analytics with Distinction — Royal Holloway, University of London  
-💼 Internship — Paymint (FinTech · Payments Domain)  
-🎯 Seeking Data Analyst & Business Analyst roles  
-🔗 [LinkedIn](https://www.linkedin.com/in/om-abhale-2519441a1/)  
-💻 [GitHub](https://github.com/Omii9600)
-
-**This project demonstrates:**
-- Descriptive data analysis on a real-world healthcare dataset
-- Advanced Excel skills — COUNTIFS, AVERAGEIFS, CORREL, SUMPRODUCT, Named Ranges, Conditional Formatting
-- Business analyst thinking — stakeholder framing, KPIs, risk prioritisation, recommendations
-- Data storytelling — every finding translated into a plain-English business insight
-
----
-
 ## 📄 License
 
 MIT License · Dataset credit: [Kaggle — Shiva Vashishtha](https://www.kaggle.com/datasets/shivavashishtha/hospital-administration-data/)
